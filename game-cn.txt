@@ -50,9 +50,7 @@ payload:
   - PROCESS-NAME,steam.exe
   - PROCESS-NAME,steamservice.exe
   - PROCESS-NAME,steamwebhelper.exe
-  - IP-CIDR,104.16.0.0/13
   - IP-CIDR,208.64.200.0/19
-  - IP-CIDR,173.245.48.0/20
   - IP-CIDR,45.121.184.0/24
   - IP-CIDR,103.10.124.0/23
   - IP-CIDR,103.28.54.0/24
